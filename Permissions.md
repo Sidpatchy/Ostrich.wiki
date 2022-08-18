@@ -1,3 +1,5 @@
+Ostrich has quite a few permissions and may not follow logical defaults for all use cases/reasons. It is not a bad idea to read about the defaults and why they have been set as such before using this plugin.
+
 ## Base permissions
 Permissions related to the basic functionality of the plugin.
 | Permission Node       | Description                                                                 | Default  | Reason for Default                 |
@@ -10,6 +12,8 @@ Permissions related to the basic functionality of the plugin.
 | ostrich.bypass.elytra | Allows users to bypass ALL elytra restrictions using /ostrich bypass elytra | none     |                                    |
 
 ## Related to GriefPrevention
+Permissions related to GriefPrevention
+
 | Permission Node                                       | Description                                                                             | Default  | Reason for Default                                                    |
 |-------------------------------------------------------|-----------------------------------------------------------------------------------------|----------|-----------------------------------------------------------------------|
 | ostrich.griefprevention.adminclaims.*                 | Disable all restrictions in admin claims.                                               | none     |                                                                       |
